@@ -1,2 +1,2 @@
 # Halving
-14323525
+Reward reduction event
